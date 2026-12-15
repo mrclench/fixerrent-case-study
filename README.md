@@ -68,7 +68,7 @@ The platform-vs-manual split is deliberate transparency: most early landlords re
 rent collected offline, and the product is designed to convert that volume onto
 Mobile Money rails over time.
 
-## What I'd highlight in an interview
+## What I'd highlight
 
 - **Payments are the hard part** — MoMo collections, webhook verification,
   disbursements, wallet accounting, and reconciliation, all in production
